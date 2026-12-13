@@ -2,6 +2,11 @@
 
 Docker image changelog:
 
+## 0.8.1
+(released 13-Dec-2026)
+- Runtime dependencies updated: gunicorn 27.0.1, passlib 1.9.6, flask-socketio 5.7.2 (with python-socketio 5.19.0 and python-engineio 4.15.2) and packaging 26.4
+- No functional changes
+
 ## 0.8.0
 (released 21-Oct-2026)
 - Page footer shows the app version, linked to the GitHub project
